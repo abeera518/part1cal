@@ -1,0 +1,70 @@
+body{
+    imge
+    background-color: black;
+    
+font-size: large;
+margin: center;
+}
+h1{
+margin: center;
+    color: white;
+    font-size: xx-large;
+    font-weight: bold;
+    padding: 20px;
+    margin: center;
+
+}
+h2{
+    padding: 20px;
+    margin: center;
+    color: white;
+
+}
+
+input{
+    width: 300px;
+    height: 40px;
+    font-size: x-large;
+    text-align: right;
+}
+.button{
+    color: brown;
+}
+#balance-amount{
+    color: white;
+    font-size: xx-large;
+    font-weight: bold;
+    text-align: center;
+}
+#enter-amount, #credit, #debit, #balance{
+    margin: 20px;
+    padding: 20px;
+    border: 2px solid white;
+    border-radius: 10px;
+}
+button{
+    width: 150px;
+    height: 40px;
+    font-size: large;
+    font-weight: bold;
+    background-color: white;
+    border-radius: 10px;
+    cursor: pointer;
+}   
+button:hover{
+    background-color: rgb(168, 13, 13);
+}
+button:active{
+    background-color: gray;
+}
+label{
+    color: white;
+    font-size: x-large;
+    font-weight: bold;
+}
+#alert-message{
+    color: red;
+    font-size: large;
+    font-weight: bold;
+    text-align: center;
+}

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Bank App</title>
+</head>
+
+<body>
+
+    <h1>WELCOME TO THE BANK APP</h1>
+    
+    <div id="enter-amount">
+        <label for="amount">Enter Amount:</label>
+        <input type="number" id="amount" name="amount">
+        <button type="button" onclick="submitAmount()">Submit</button>
+    </div>
+    <div id="credit">
+        <h2>Credit Section</h2>
+
+        <label for="credit-amount">Credit Amount:</label>
+        <input type="number" id="credit-amount" name="credit-amount">
+        <button type="button" onclick="submitCredit()">Submit Credit</button>
+    </div>
+    <div id="debit">
+        <h2>Debit Section</h2>
+
+        <label for="debit-amount">Debit Amount:</label>
+        <input type="number" id="debit-amount" name="debit-amount">
+        <button type="button" onclick="submitDebit()">Submit Debit</button>
+    </div>
+    <div id="balance">
+        <h2>Balance Section</h2>
+        <p id="balance-amount">Balance: $0</p>
+        <button type="button" onclick="showBalance()">Show Balance</button>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

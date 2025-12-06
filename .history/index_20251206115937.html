@@ -1,0 +1,43 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    
+    <title>Document</title>
+</head>
+<body>
+    <h1>WELCOME TO THE BANK APP</h1>
+    <div id="ENTER AMOUNT">
+        <label for="amount">Enter Amount:</label>
+        <input type="number" id="amount" name="amount" />
+        <button type="button" onclick="submitAmount()">Submit</button>
+    </div>
+    <div id="Credit">
+        <h2>Credit Section</h2>
+       >
+        </button type="button" onclick="goToCredit()"
+    ></button>
+        <label for="credit-amount">Credit Amount</label>
+        <input type="number" id="credit-amount" name="credit-amount"
+    />
+        <button type="button" onclick="submitCredit()">Submit Credit</button>
+    </div>
+    <div id="Debit">
+        <h2>Debit Section</h2>
+        <label for="debit-amount">Debit Amount</label>
+        <input type="number" id="debit-amount" name="debit-amount" />
+        <button type="button" onclick="submitDebit()">Submit Debit</button>
+    </div>
+<function>
+    if (amount < 100) {
+        alert("Please enter a valid amount.");
+        return;
+    }
+    
+</function>
+  <script src="script.js"></script>
+
+    
+</body>
+</html>

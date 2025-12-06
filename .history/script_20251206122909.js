@@ -1,0 +1,9 @@
+function submitAmount() {
+    const amount = Number(document.getElementById('amount').value);
+    if (!isNaN(amount) && amount > 0) {
+        alert(`Amount submitted: $${amount}`);
+    } else {
+        alert('Please enter a valid amount.');
+    }
+
+}
